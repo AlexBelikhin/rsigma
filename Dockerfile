@@ -38,6 +38,7 @@ RUN cargo build --release --all-features --locked -p rsigma \
 FROM scratch
 
 COPY --from=builder /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
+COPY LICENSE /usr/share/licenses/rsigma/LICENSE
 COPY --from=builder /build/target/release/rsigma /rsigma
 
 USER 65534:65534

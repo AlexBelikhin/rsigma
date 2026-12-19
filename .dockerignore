@@ -3,7 +3,6 @@ target/
 .github/
 editors/
 *.md
-LICENSE
 
 # Workspace-root content not needed for the daemon binary build. Each
 # entry trims the build context that buildkit ships to the container
