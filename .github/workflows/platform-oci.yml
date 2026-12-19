@@ -3,6 +3,7 @@ name: Platform RSigma OCI release
 on:
   push:
     tags: ['v*-platform.*']
+  workflow_dispatch:
 
 permissions: {}
 
